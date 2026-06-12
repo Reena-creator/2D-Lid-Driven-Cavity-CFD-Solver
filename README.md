@@ -122,11 +122,3 @@ This project strengthened my understanding of:
 This repository is part of my journey in learning **Computational Fluid Dynamics (CFD)** and implementing numerical methods from scratch using Python.
 
 ---
-
-<div align="center">
-
-### 🚀 Happy Coding • Happy Simulating • Keep Exploring 🌌
-
-⭐ If you find this project interesting, consider giving it a star!
-
-</div>
